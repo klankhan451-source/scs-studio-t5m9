@@ -362,12 +362,15 @@ var Book = (function () {
     var pages = [];
     var s1 = '<rect width="' + W + '" height="' + H + '" fill="#fff6df"/>' +
       '<svg x="70" y="60" width="430" height="556" viewBox="0 0 ' + size.W + ' ' + size.H + '">' + Covers.front(cfg.cover, coverCtx).replace(/<\/?svg[^>]*>/g, '') + '</svg>' +
-      '<text x="540" y="240" font-size="52" font-weight="800" fill="#1b365d">Build complete</text>' +
-      '<text x="540" y="300" font-size="52" font-weight="800" fill="#1b365d">scissor skills</text>' +
-      '<text x="540" y="360" font-size="52" font-weight="800" fill="#1b365d">books in minutes</text>' +
+      /* Text column runs x=540 to the card edge (1000): keep every line
+       * under ~420 units wide at its font size, or it clips on the right. */
+      '<text x="540" y="240" font-size="50" font-weight="800" fill="#1b365d">Build complete</text>' +
+      '<text x="540" y="300" font-size="50" font-weight="800" fill="#1b365d">scissor skills</text>' +
+      '<text x="540" y="360" font-size="50" font-weight="800" fill="#1b365d">books in minutes</text>' +
       '<text x="540" y="440" font-size="30" fill="#e07a1f" font-weight="700">6 cutting levels · Ages 3–7</text>' +
-      '<text x="540" y="492" font-size="30" fill="#e07a1f" font-weight="700">One-sided pages · KDP + Etsy sizes</text>' +
-      '<text x="540" y="544" font-size="30" fill="#e07a1f" font-weight="700">Extended licence included</text>';
+      '<text x="540" y="492" font-size="30" fill="#e07a1f" font-weight="700">One-sided pages</text>' +
+      '<text x="540" y="544" font-size="30" fill="#e07a1f" font-weight="700">KDP + Etsy sizes</text>' +
+      '<text x="540" y="596" font-size="30" fill="#e07a1f" font-weight="700">Extended licence included</text>';
     pages.push(pageSVG(W, H, s1));
     var s2 = '<rect width="' + W + '" height="' + H + '" fill="#eef7ff"/>' +
       '<text x="500" y="90" text-anchor="middle" font-size="46" font-weight="800" fill="#1b365d">Real pages from the book</text>';
