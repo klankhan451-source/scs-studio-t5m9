@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Scissor Skills Studio Pro — Songlap Deals</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ ACCESS GATE ============ -->
+<div id="lock-screen">
+  <div class="lock-card">
+    <div class="lock-logo">✂️</div>
+    <h1>Scissor Skills Studio Pro</h1>
+    <p class="lock-sub">A Songlap Deals tool for KDP publishers, Etsy &amp; TPT sellers, teachers and parents.<br>
+    Build complete scissor-skills practice books for Ages 3–7.<br>
+    Enter your name and your access code to unlock.</p>
+    <form id="lock-form">
+      <input type="text" id="lock-name" placeholder="Your name" autocomplete="name" spellcheck="false">
+      <input type="text" id="lock-input" placeholder="Your access code" autocomplete="off"
+             autocapitalize="characters" spellcheck="false">
+      <button type="submit" class="btn btn-gold" id="lock-submit">Unlock</button>
+    </form>
+    <p id="lock-error" class="lock-error" hidden></p>
+    <p class="lock-note">Your purchase includes an <strong>Extended licence</strong> — the books you create are yours to publish and sell on KDP &amp; Etsy.</p>
+    <p class="lock-note">Your name and code were included with your purchase delivery.</p>
+  </div>
+</div>
+
+<!-- ============ APP (hidden until unlocked) ============ -->
+<div id="app" hidden>
+
+<div id="license-bar" class="license-bar" hidden>Licensed to: <span id="license-name"></span> · <span id="license-code"></span> · Extended licence</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="brand-icon">✂️</span>
+      <div>
+        <div class="brand-name">SONGLAP DEALS</div>
+        <div class="brand-tag">Scissor Skills Studio Pro</div>
+      </div>
+    </div>
+    <div class="header-note">Straight lines → waves → zigzags → curves &amp; spirals → shapes → cut-out pictures &amp; cut-and-paste → print-ready cutting books for Ages 3–7 · one-sided pages · colour or ink-saver B&amp;W</div>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="controls card">
+    <h2>Build your book</h2>
+
+    <label>Book title
+      <input type="text" id="ctl-title" value="My First Scissor Skills">
+    </label>
+    <label>Child's name <span class="opt">(optional — personalises the book)</span>
+      <input type="text" id="ctl-child" placeholder="e.g. Emma" spellcheck="false">
+    </label>
+    <label>Publisher name <span class="opt">(printed on the covers)</span>
+      <input type="text" id="ctl-publisher" value="Songlap Deals" placeholder="e.g. Little Learners Press" spellcheck="false">
+    </label>
+
+    <label>Age band
+      <select id="ctl-age">
+        <option value="3-4">Ages 3–4 · first cuts, thick lines</option>
+        <option value="4-5" selected>Ages 4–5 · growing control</option>
+        <option value="5-6">Ages 5–6 · confident cutters</option>
+        <option value="6-7">Ages 6–7 · precision practice</option>
+      </select>
+    </label>
+
+    <fieldset>
+      <legend>Cutting levels</legend>
+      <div class="check-grid" id="ctl-levels">
+        <label><input type="checkbox" value="1" checked> L1 · Straight lines &amp; snips</label>
+        <label><input type="checkbox" value="2" checked> L2 · Wavy lines</label>
+        <label><input type="checkbox" value="3" checked> L3 · Zigzag lines</label>
+        <label><input type="checkbox" value="4" checked> L4 · Curves &amp; spirals</label>
+        <label><input type="checkbox" value="5" checked> L5 · Basic shapes</label>
+        <label><input type="checkbox" value="6" checked> L6 · Cut-outs &amp; cut-and-paste</label>
+      </div>
+      <div class="btn-row">
+        <button type="button" class="btn btn-small" id="preset-all">Full progression</button>
+        <button type="button" class="btn btn-small" id="preset-starter">Starter (L1–L3)</button>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Cut-out picture themes (Level 6)</legend>
+      <div class="check-grid" id="ctl-themes">
+        <label><input type="checkbox" value="animals" checked> Animals</label>
+        <label><input type="checkbox" value="vehicles" checked> Vehicles</label>
+        <label><input type="checkbox" value="food" checked> Food</label>
+        <label><input type="checkbox" value="nature" checked> Nature</label>
+        <label><input type="checkbox" value="sea"> Under the Sea</label>
+        <label><input type="checkbox" value="space"> Space</label>
+        <label><input type="checkbox" value="holidays"> Holidays</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Bonus pages</legend>
+      <div class="check-grid">
+        <label><input type="checkbox" id="ctl-bonus-colour" checked> Colour-then-cut pages</label>
+        <label><input type="checkbox" id="ctl-bonus-hair" checked> Haircut fun pages</label>
+        <label><input type="checkbox" id="ctl-bonus-weave" checked> Paper weaving strips</label>
+      </div>
+    </fieldset>
+
+    <label>Pages per level
+      <select id="ctl-perlevel">
+        <option value="2">2 per level · short book</option>
+        <option value="3">3 per level</option>
+        <option value="4" selected>4 per level</option>
+        <option value="6">6 per level · big book</option>
+      </select>
+    </label>
+
+    <label>Paper size
+      <select id="ctl-size">
+        <option value="letter" selected>US Letter · 8.5 × 11 in</option>
+        <option value="a4">A4 · 210 × 297 mm</option>
+        <option value="kdp8511">KDP · 8.5 × 11 in</option>
+        <option value="kdp810">KDP · 8 × 10 in</option>
+        <option value="kdp69">KDP · 6 × 9 in</option>
+      </select>
+    </label>
+
+    <label>Colour mode
+      <select id="ctl-colour">
+        <option value="colour" selected>Colour</option>
+        <option value="bw">Black &amp; white (ink-saver)</option>
+      </select>
+    </label>
+
+    <label>Book style
+      <select id="ctl-style">
+        <option value="bright" selected>Bright &amp; Playful — colourful themed pages</option>
+        <option value="calm">Calm Classroom — cream &amp; cobalt, clean and simple</option>
+      </select>
+    </label>
+
+    <label>Cover design
+      <select id="ctl-cover"><!-- populated by app.js: 12 families --></select>
+    </label>
+
+    <label class="check-line"><input type="checkbox" id="ctl-onesided" checked>
+      One-sided pages (blank back after every cutting page — best for real cutting)</label>
+
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" id="btn-build">✂ Build Book</button>
+      <button type="button" class="btn" id="btn-print" disabled>🖨 Print / PDF</button>
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn" id="btn-open" disabled>📖 Open book in new tab</button>
+      <button type="button" class="btn" id="btn-wrap" disabled>KDP Wrap Cover</button>
+      <button type="button" class="btn" id="btn-listing" disabled>Etsy Listing Images</button>
+    </div>
+    <p class="hint"><strong>On a phone?</strong> “Open book in new tab”, then use your browser menu → Print → Save as PDF. (Android Chrome cannot print straight from this page — the new tab is the reliable way.)</p>
+    <p class="hint" id="build-status">Unlock, choose your options, then Build Book. Every cutting path has a ✂ start marker, a green start dot and a direction arrow.</p>
+  </section>
+
+  <section class="preview-wrap">
+    <div id="book-preview" class="book-preview">
+      <p class="preview-empty">Your book preview will appear here.</p>
+    </div>
+  </section>
+</main>
+</div>
+
+<!-- Print-only areas -->
+<div id="print-area" hidden></div>
+
+<script src="engine.js"></script>
+<script src="covers.js"></script>
+<script src="book.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
